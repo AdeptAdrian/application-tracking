@@ -1,0 +1,8 @@
+node_modules/
+server/job-tracker.db
+server/job-tracker.db-shm
+server/job-tracker.db-wal
+.env
+client/dist/
+.DS_Store
+.playwright-mcp/
